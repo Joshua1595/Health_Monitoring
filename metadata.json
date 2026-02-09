@@ -1,0 +1,8 @@
+
+{
+  "name": "CardiaGuard AI",
+  "description": "Real-time AI-powered health monitoring system for wearable integration and predictive medical risk assessment.",
+  "requestFramePermissions": [
+    "notifications"
+  ]
+}
